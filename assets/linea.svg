@@ -3,4 +3,4 @@
 <radialGradient id="bg" cx=".8" cy=".55" r=".7"><stop stop-color="#492363"/><stop offset=".58" stop-color="#251437"/><stop offset="1" stop-color="#180e25"/></radialGradient>
 <radialGradient id="planet" cx=".25" cy=".12" r=".92"><stop stop-color="#ffe1f1"/><stop offset=".29" stop-color="#ff96cc"/><stop offset=".64" stop-color="#a863eb"/><stop offset="1" stop-color="#4a2380"/></radialGradient>
 <path id="s" d="M0 -14 Q1 -1 12 0 Q1 1 0 14 Q-1 1 -12 0 Q-1 -1 0 -14" fill="#ffcaeb"/>
-</defs><path d="M0 15H476 M524 15H1000" stroke="url(#ink)" opacity=".6"/><use xlink:href="#s" transform="translate(500 15) scale(.85)" style="filter:none"/><circle cx="500" cy="15" r="4" fill="#c987f2"/></svg>
+</defs><path d="M0 15H476 M524 15H1000" stroke="#b385de" opacity=".45"/><use xlink:href="#s" transform="translate(500 15) scale(.85)" style="filter:none"/><circle cx="500" cy="15" r="4" fill="#c987f2"/></svg>
