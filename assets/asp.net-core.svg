@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 130 32" width="130" height="32" font-family="Segoe UI,Arial,sans-serif"><defs>
+<linearGradient id="ink" x2="1" y2=".3"><stop stop-color="#bc98ff"/><stop offset="1" stop-color="#ff96cd"/></linearGradient>
+<radialGradient id="bg" cx=".8" cy=".55" r=".7"><stop stop-color="#492363"/><stop offset=".58" stop-color="#251437"/><stop offset="1" stop-color="#180e25"/></radialGradient>
+<radialGradient id="planet" cx=".25" cy=".12" r=".92"><stop stop-color="#ffe1f1"/><stop offset=".29" stop-color="#ff96cc"/><stop offset=".64" stop-color="#a863eb"/><stop offset="1" stop-color="#4a2380"/></radialGradient>
+<path id="s" d="M0 -14 Q1 -1 12 0 Q1 1 0 14 Q-1 1 -12 0 Q-1 -1 0 -14" fill="#ffcaeb"/>
+</defs><rect width="130" height="32" rx="9" fill="#34204f"/><text x="50%" y="21.5" text-anchor="middle" font-size="15" font-weight="600" fill="#e1c7ff">ASP.NET Core</text></svg>

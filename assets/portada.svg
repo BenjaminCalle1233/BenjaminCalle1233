@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 245" width="1000" height="245" font-family="Segoe UI,Arial,sans-serif"><defs>
+<linearGradient id="ink" x2="1" y2=".3"><stop stop-color="#bc98ff"/><stop offset="1" stop-color="#ff96cd"/></linearGradient>
+<radialGradient id="bg" cx=".8" cy=".55" r=".7"><stop stop-color="#492363"/><stop offset=".58" stop-color="#251437"/><stop offset="1" stop-color="#180e25"/></radialGradient>
+<radialGradient id="planet" cx=".25" cy=".12" r=".92"><stop stop-color="#ffe1f1"/><stop offset=".29" stop-color="#ff96cc"/><stop offset=".64" stop-color="#a863eb"/><stop offset="1" stop-color="#4a2380"/></radialGradient>
+<path id="s" d="M0 -14 Q1 -1 12 0 Q1 1 0 14 Q-1 1 -12 0 Q-1 -1 0 -14" fill="#ffcaeb"/>
+</defs><rect width="1000" height="245" rx="21" fill="url(#bg)"/>
+<text x="57" y="65" fill="#f9a4d4" font-size="15" font-weight="bold" letter-spacing="4">HOLA, SOY</text>
+<text x="52" y="145" fill="#fff5ff" font-size="78" font-weight="700" letter-spacing="-3">Benjamin C<tspan fill="#f7a1d8">.</tspan></text>
+<text x="58" y="192" fill="#d5b9f7" font-size="23">Desarrollo full-stack y videojuegos</text>
+<g transform="translate(794 122) rotate(-23)">
+<ellipse rx="159" ry="40" stroke="#b38ee6" stroke-opacity=".45" fill="none"/>
+<ellipse rx="132" ry="27" stroke="#f5aade" stroke-width="2" fill="none"/>
+<circle r="72" fill="url(#planet)"/>
+<path d="M-132 0 A132 27 0 0 0 132 0" fill="none" stroke="#ffd0ef" stroke-width="2.5"/>
+<circle cx="-147" cy="15" r="5" fill="#ff9dd6"/></g>
+<use xlink:href="#s" transform="translate(669 76) scale(1.1)"/><use xlink:href="#s" transform="translate(897 165) scale(.8)"/><use xlink:href="#s" transform="translate(926 138) scale(.4)"/>
+<circle cx="866" cy="40" r="3" fill="#d3aafa"/><circle cx="714" cy="205" r="2" fill="#d3aafa"/></svg>
